@@ -1,4 +1,4 @@
-🩺 Medical Image Analysis App (Qwen + Bytez + Streamlit)
+# 🩺 Medical Image Analysis App (Qwen + Bytez + Streamlit)
 🔍 Project Overview
 
 Ye project ek AI-powered medical image analysis web app hai, jo users ko medical images upload karne deta hai aur AI ke through structured medical-style analysis generate karta hai.
@@ -124,3 +124,4 @@ AI-generated medical-style report is shown on the UI.
    - Not pushed to GitHub
    - Streamlit Cloud uses Secrets Manager"# medical-AI-Image-Analyzer" 
 "# Medical-AI-Image-Analyzer" 
+
